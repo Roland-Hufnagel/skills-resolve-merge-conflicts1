@@ -19,4 +19,4 @@ In order to <benefit/purpose>
 - [ ] How should something behave?
 - [ ] What is the text of an alert?
 ## Tasks
-- [ ] List the tasks that need to be performed within the dev team
+- [ ] List the tasks that need to be performed within the dev team!
